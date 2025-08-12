@@ -1,0 +1,78 @@
+.viewport{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: beige;
+    height: 100%;
+    width: 100%;
+}
+
+.title{
+    /* background-color: red; */
+    border-radius: 5px;
+    padding: 1%;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+.chatbox{
+    padding: 1%;
+    border-radius: 10px;
+    background-color: bisque;
+    width: 50%;
+}
+
+.convo {
+
+    background-color: white;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-top: 2%;
+    padding-bottom: 4%;
+    margin-bottom: 1%
+}
+
+.messages{
+    margin:0;
+    padding: 0;
+    align-items:flex-start;
+    /* justify-content: left; */
+    /* background-color: blue; */
+}
+
+.input{
+    display:block;
+    flex-direction:row;
+    padding: 2%;
+    border-radius: 5px;
+
+    background-color: white;
+}
+
+.name{
+    width: 10%;
+}
+
+.text-input {
+    /* padding: 1px; */
+    display:block;
+    /* position: relative; */
+    /* top:0; */
+    /* right:0; */
+    background-color: blue;
+    /* width: 80% */
+}
+/* .text-input input {
+    width: 100%
+} */
+
+.send-button {
+    /* position: relative;
+    top:0;
+    right:0; */
+    background-color: aqua;
+    width: 20%
+}
+
+
